@@ -20,6 +20,9 @@ Final-semester CS undergraduate with industry experience at **NETSOL Technologie
 ---
 
 ### Collaborative Projects
+**[InsightEd](https://github.com/saystalha/InsightEd)** — AI-powered virtual classroom with real-time student alertness monitoring.
+
+↳ Engineered 28 behavioral features and chose Random Forest for efficient local inference. Integrated MediaPipe and ONNX Runtime Web to analyze video directly in the student’s browser.
 
 **[ComplyAgent](https://github.com/FaizanKhan-py/ComplyAgent)** — Agentic AI for compliant collections and intelligent decision-making.
 
